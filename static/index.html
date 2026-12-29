@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XO energy-money model</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="glyph">⚡</span><h1>XO energy-money model</h1><span class="sub">BTC · miners · treasury switch · paper book</span></div>
+  <div class="hdr-right"><span id="asof" class="muted"></span><button id="reload" title="Re-read the data files">Reload</button></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="simple" class="on">Simple</button>
+  <button data-tab="overview">Overview</button>
+  <button data-tab="margin">Margin M vs M*</button>
+  <button data-tab="paper">Paper book</button>
+  <button data-tab="scorecard">Scorecard</button>
+  <button data-tab="mstr">Strategy / MSTR</button>
+  <button data-tab="inputs">Inputs</button>
+  <button data-tab="nodeflows">Node flows <small>(later)</small></button>
+  <button data-tab="data">Data files</button>
+</nav>
+<main>
+  <section id="tab-simple" class="tab on"></section>
+  <section id="tab-overview" class="tab"></section>
+  <section id="tab-margin" class="tab"></section>
+  <section id="tab-paper" class="tab"></section>
+  <section id="tab-scorecard" class="tab"></section>
+  <section id="tab-mstr" class="tab"></section>
+  <section id="tab-inputs" class="tab"></section>
+  <section id="tab-nodeflows" class="tab"></section>
+  <section id="tab-data" class="tab"></section>
+</main>
+<footer class="muted">Read-only view of minunwello's and meponzi's files · loopback only · paper trading only, no real orders</footer>
+<script src="/charts.js"></script>
+<script src="/shape.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
